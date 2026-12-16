@@ -4,6 +4,8 @@ export type IconCategory =
 	| "folders"
 	| "colors"
 	| "categories"
+	| "security"
+	| "dev"
 	| "generic"
 	| "files"
 	| "custom";

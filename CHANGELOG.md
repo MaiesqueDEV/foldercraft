@@ -4,6 +4,14 @@ Todas as mudanças notáveis do **FolderCraft – Custom Sidebar** serão docume
 
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o versionamento segue [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
+## [1.1.0] - 2026-12-16
+
+### Adicionado
+- **Nova categoria "Segurança & Redes" (18 ícones SVG originais)**: Segurança Wi-Fi, Auditoria Wi-Fi / Aircrack-ng, Captura de Pacotes (Wireshark/pcap), Pentest / Alvo, Criptografia & Senhas, Handshake & Chaves, Firewall & Defesa, Varredura / Nmap, Vulnerabilidade / Exploit, Análise de Malware, Root Shell / Kali, VPN & Túnel Seguro, Roteador / Access Point, Rádio / SDR / Monitor Mode, Forense Digital, CTF & Laboratórios, OSINT & Reconhecimento e Wordlists & Dicionários.
+- **Nova categoria "Dev & Infra" (12 ícones SVG originais)**: Terminal & CLI, Linux & Sistemas, Git & Repositórios, Python, Java & JVM, APIs & Integrações, Containers & Docker, Servidores & Homelab, Máquinas Virtuais, Cloud & DevOps, Scripts & Automação e Hardware & IoT.
+- **8 novas regras automáticas padrão** para pastas de Segurança Wi-Fi/Aircrack, Pentest/CTF, Segurança da Informação, Redes/Nmap/Wireshark, Linux/Kali, Wordlists, Scripts e Laboratórios/VMs.
+- Total da biblioteca expandido para **105 arquivos SVG originais**.
+
 ## [1.0.0] - 2026-12-16
 
 ### Adicionado

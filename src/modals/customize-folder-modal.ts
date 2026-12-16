@@ -201,6 +201,8 @@ export class CustomizeFolderModal extends Modal {
 			"all",
 			"folders",
 			"colors",
+			"security",
+			"dev",
 			"categories",
 			"generic",
 			"files",

@@ -8,9 +8,11 @@ O **FolderCraft** é um plugin independente para Obsidian que traz uma bibliotec
 
 ## Principais Funcionalidades
 
-- **Biblioteca própria com 75 ícones SVG originais**:
+- **Biblioteca própria com 105 ícones SVG originais**:
   - 4 estilos de pasta com versões **fechada e aberta** (*Windows 11 Moderno*, *Tridimensional Suave*, *Minimalista* e *Monocromático*).
   - 9 variações de pastas coloridas prontas (amarela, azul, azul-clara, verde, vermelha, roxa, laranja, rosa e cinza), todas com versões fechada e aberta.
+  - 18 ícones de **Segurança & Redes** (Segurança Wi-Fi, Auditoria Wi-Fi / Aircrack-ng, Captura de Pacotes, Pentest, Criptografia, Handshake, Firewall, Nmap, Vulnerabilidade/Exploit, Análise de Malware, Root Shell/Kali, VPN, Roteador/AP, Rádio/SDR, Forense Digital, CTF, OSINT e Wordlists).
+  - 12 ícones de **Dev & Infra** (Terminal/CLI, Linux, Git, Python, Java, APIs, Docker/Containers, Servidores, Máquinas Virtuais, Cloud/DevOps, Scripts e Hardware/IoT).
   - 33 ícones de categorias temáticas (Trabalho, Projetos, Estudos, Escola, Faculdade, Documentos, Imagens, Fotografias, Vídeos, Música, Downloads, Arquivos Compactados, Programação, Desenvolvimento Web, WordPress, Flutter, Banco de Dados, Finanças, Dinheiro, Saúde, Família, Pessoal, Viagens, Ideias, Anotações, Livros, Pesquisa, Clientes, Empresas, Backup, Configurações, Favoritos e Arquivo Morto).
   - 8 ícones genéricos personalizáveis e 4 ícones complementares de arquivos.
 - **Personalização completa por pasta**:
@@ -40,6 +42,8 @@ O **FolderCraft** é um plugin independente para Obsidian que traz uma bibliotec
 | **Estilos de Pasta** | Windows 11 Moderno, 3D Suave, Minimalista, Monocromático | Sim |
 | **Pastas Coloridas** | Amarela, Azul, Azul-Clara, Verde, Vermelha, Roxa, Laranja, Rosa, Cinza | Sim |
 | **Produtividade & Trabalho** | Trabalho, Projetos, Clientes, Empresas, Finanças, Dinheiro, Backup | Cor adaptável |
+| **Segurança & Redes** | Wi-Fi, Aircrack-ng, Pacotes/Wireshark, Pentest, Criptografia, Handshake, Firewall, Nmap, Exploit, Malware, Root Shell/Kali, VPN, Roteador/AP, Rádio/SDR, Forense, CTF, OSINT, Wordlists | Cor adaptável |
+| **Dev & Infra** | Terminal/CLI, Linux, Git, Python, Java, APIs, Containers/Docker, Servidores, VMs, Cloud/DevOps, Scripts, Hardware/IoT | Cor adaptável |
 | **Tecnologia** | Programação, Desenvolvimento Web, WordPress, Flutter, Banco de Dados | Cor adaptável |
 | **Estudos & Conhecimento** | Estudos, Escola, Faculdade, Livros, Pesquisa, Ideias, Anotações, Documentos | Cor adaptável |
 | **Mídia & Pessoal** | Imagens, Fotografias, Vídeos, Música, Downloads, Compactados, Saúde, Família, Pessoal, Viagens, Favoritos, Arquivo Morto | Cor adaptável |

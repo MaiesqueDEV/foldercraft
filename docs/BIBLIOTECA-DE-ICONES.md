@@ -67,7 +67,43 @@ Todos utilizam `currentColor` com preenchimento translúcido suave (`fill-opacit
 - `cat-favorites` — Favoritos (`favorites.svg`)
 - `cat-archive-box` — Arquivo Morto (`archive-box.svg`)
 
-## 4. Ícones Genéricos e Complementares
+## 4. Segurança & Redes (`assets/icons/security/`)
+
+- `sec-wifi` — Segurança Wi-Fi (`wifi-security.svg`)
+- `sec-wifi-audit` — Auditoria Wi-Fi / Aircrack (`wifi-audit.svg`)
+- `sec-packets` — Captura de Pacotes / Wireshark (`packet-sniffing.svg`)
+- `sec-pentest` — Pentest / Alvo (`pentest-target.svg`)
+- `sec-crypto` — Criptografia & Senhas (`lock-crypto.svg`)
+- `sec-handshake` — Handshake & Chaves (`key-handshake.svg`)
+- `sec-firewall` — Firewall & Defesa (`firewall.svg`)
+- `sec-nmap` — Varredura / Nmap (`network-scan.svg`)
+- `sec-bug` — Vulnerabilidade / Exploit (`vulnerability.svg`)
+- `sec-malware` — Análise de Malware (`malware-analysis.svg`)
+- `sec-root-shell` — Root Shell / Kali (`terminal-root.svg`)
+- `sec-vpn` — VPN & Túnel Seguro (`vpn-tunnel.svg`)
+- `sec-router` — Roteador / Access Point (`router-ap.svg`)
+- `sec-rf` — Rádio / SDR / Monitor (`antenna-rf.svg`)
+- `sec-forensics` — Forense Digital (`forensics.svg`)
+- `sec-ctf` — CTF & Laboratórios (`ctf-flag.svg`)
+- `sec-osint` — OSINT & Reconhecimento (`osint-eye.svg`)
+- `sec-wordlist` — Wordlists & Dicionários (`wordlist.svg`)
+
+## 5. Dev & Infra (`assets/icons/dev/`)
+
+- `dev-terminal` — Terminal & CLI (`terminal-cli.svg`)
+- `dev-linux` — Linux & Sistemas (`linux.svg`)
+- `dev-git` — Git & Repositórios (`git-branch.svg`)
+- `dev-python` — Python (`python.svg`)
+- `dev-java` — Java & JVM (`java.svg`)
+- `dev-api` — APIs & Integrações (`api-rest.svg`)
+- `dev-containers` — Containers & Docker (`docker-container.svg`)
+- `dev-server` — Servidores & Homelab (`server-rack.svg`)
+- `dev-vm` — Máquinas Virtuais (`virtual-machine.svg`)
+- `dev-cloud` — Cloud & DevOps (`cloud-infra.svg`)
+- `dev-scripts` — Scripts & Automação (`regex-script.svg`)
+- `dev-hardware` — Hardware & IoT (`hardware-iot.svg`)
+
+## 6. Ícones Genéricos e Complementares
 
 - **Genéricos** (`assets/icons/categories/generic-*.svg`): `gen-tag`, `gen-box`, `gen-bolt`, `gen-shield`, `gen-calendar`, `gen-inbox`, `gen-rocket`, `gen-compass`.
 - **Arquivos** (`assets/icons/files/`): `file-markdown`, `file-code`, `file-media`, `file-archive`.

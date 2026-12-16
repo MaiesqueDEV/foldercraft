@@ -66,6 +66,40 @@ import catSettings from "../assets/icons/categories/settings.svg";
 import catFavorites from "../assets/icons/categories/favorites.svg";
 import catArchiveBox from "../assets/icons/categories/archive-box.svg";
 
+// Segurança da Informação, Wi-Fi & Redes
+import secWifi from "../assets/icons/security/wifi-security.svg";
+import secWifiAudit from "../assets/icons/security/wifi-audit.svg";
+import secPackets from "../assets/icons/security/packet-sniffing.svg";
+import secPentest from "../assets/icons/security/pentest-target.svg";
+import secCrypto from "../assets/icons/security/lock-crypto.svg";
+import secHandshake from "../assets/icons/security/key-handshake.svg";
+import secFirewall from "../assets/icons/security/firewall.svg";
+import secNmap from "../assets/icons/security/network-scan.svg";
+import secBug from "../assets/icons/security/vulnerability.svg";
+import secMalware from "../assets/icons/security/malware-analysis.svg";
+import secRootShell from "../assets/icons/security/terminal-root.svg";
+import secVpn from "../assets/icons/security/vpn-tunnel.svg";
+import secRouter from "../assets/icons/security/router-ap.svg";
+import secRf from "../assets/icons/security/antenna-rf.svg";
+import secForensics from "../assets/icons/security/forensics.svg";
+import secCtf from "../assets/icons/security/ctf-flag.svg";
+import secOsint from "../assets/icons/security/osint-eye.svg";
+import secWordlist from "../assets/icons/security/wordlist.svg";
+
+// Programação & Infraestrutura
+import devTerminal from "../assets/icons/dev/terminal-cli.svg";
+import devLinux from "../assets/icons/dev/linux.svg";
+import devGit from "../assets/icons/dev/git-branch.svg";
+import devPython from "../assets/icons/dev/python.svg";
+import devJava from "../assets/icons/dev/java.svg";
+import devApi from "../assets/icons/dev/api-rest.svg";
+import devContainers from "../assets/icons/dev/docker-container.svg";
+import devServer from "../assets/icons/dev/server-rack.svg";
+import devVm from "../assets/icons/dev/virtual-machine.svg";
+import devCloud from "../assets/icons/dev/cloud-infra.svg";
+import devScripts from "../assets/icons/dev/regex-script.svg";
+import devHardware from "../assets/icons/dev/hardware-iot.svg";
+
 // Genéricos
 import genTag from "../assets/icons/categories/generic-tag.svg";
 import genBox from "../assets/icons/categories/generic-box.svg";
@@ -99,6 +133,8 @@ export const ICON_CATEGORY_LABELS: Record<IconCategory, string> = {
 	folders: "Estilos de Pasta",
 	colors: "Pastas Coloridas",
 	categories: "Categorias Temáticas",
+	security: "Segurança & Redes",
+	dev: "Dev & Infra",
 	generic: "Genéricos",
 	files: "Arquivos",
 	custom: "Importados",
@@ -543,6 +579,291 @@ const BUILTIN_ICONS: IconDefinition[] = [
 		svg: catArchiveBox,
 		colorable: true,
 		defaultColor: "#64748B",
+	},
+
+	// Segurança da Informação, Wi-Fi & Pentest
+	{
+		id: "sec-wifi",
+		name: "Segurança Wi-Fi",
+		category: "security",
+		tags: ["wifi", "wi-fi", "wireless", "wpa", "wpa2", "wpa3", "seguranca", "redes", "wlan"],
+		svg: secWifi,
+		colorable: true,
+		defaultColor: "#38BDF8",
+	},
+	{
+		id: "sec-wifi-audit",
+		name: "Auditoria Wi-Fi / Aircrack",
+		category: "security",
+		tags: [
+			"aircrack",
+			"aircrack-ng",
+			"airodump",
+			"aireplay",
+			"airmon",
+			"wifi",
+			"wi-fi",
+			"auditoria",
+			"deauth",
+			"pentest",
+		],
+		svg: secWifiAudit,
+		colorable: true,
+		defaultColor: "#F05252",
+	},
+	{
+		id: "sec-packets",
+		name: "Captura de Pacotes",
+		category: "security",
+		tags: ["wireshark", "tcpdump", "pcap", "pacotes", "sniffing", "rede", "trafego", "monitor"],
+		svg: secPackets,
+		colorable: true,
+		defaultColor: "#38BDF8",
+	},
+	{
+		id: "sec-pentest",
+		name: "Pentest / Alvo",
+		category: "security",
+		tags: ["pentest", "redteam", "red team", "alvo", "target", "ataque", "offsec", "hacking"],
+		svg: secPentest,
+		colorable: true,
+		defaultColor: "#F05252",
+	},
+	{
+		id: "sec-crypto",
+		name: "Criptografia & Senhas",
+		category: "security",
+		tags: ["criptografia", "crypto", "hash", "hashcat", "john", "senhas", "aes", "rsa", "cadeado"],
+		svg: secCrypto,
+		colorable: true,
+		defaultColor: "#EAB308",
+	},
+	{
+		id: "sec-handshake",
+		name: "Handshake & Chaves",
+		category: "security",
+		tags: ["handshake", "pmkid", "chaves", "ssh", "key", "autenticacao", "wpa", "credenciais"],
+		svg: secHandshake,
+		colorable: true,
+		defaultColor: "#F7C844",
+	},
+	{
+		id: "sec-firewall",
+		name: "Firewall & Defesa",
+		category: "security",
+		tags: ["firewall", "blueteam", "blue team", "defesa", "iptables", "ufw", "waf", "soc"],
+		svg: secFirewall,
+		colorable: true,
+		defaultColor: "#FB8A3C",
+	},
+	{
+		id: "sec-nmap",
+		name: "Varredura / Nmap",
+		category: "security",
+		tags: ["nmap", "scan", "varredura", "radar", "portas", "recon", "enumeracao", "hosts"],
+		svg: secNmap,
+		colorable: true,
+		defaultColor: "#34C76A",
+	},
+	{
+		id: "sec-bug",
+		name: "Vulnerabilidade / Exploit",
+		category: "security",
+		tags: ["exploit", "bug", "cve", "vulnerabilidade", "metasploit", "burp", "owasp", "bounty"],
+		svg: secBug,
+		colorable: true,
+		defaultColor: "#F05252",
+	},
+	{
+		id: "sec-malware",
+		name: "Análise de Malware",
+		category: "security",
+		tags: ["malware", "engenharia reversa", "reversing", "virus", "sandbox", "alerta", "ameaca"],
+		svg: secMalware,
+		colorable: true,
+		defaultColor: "#FB8A3C",
+	},
+	{
+		id: "sec-root-shell",
+		name: "Root Shell / Kali",
+		category: "security",
+		tags: ["kali", "root", "shell", "sudo", "privesc", "escalacao", "terminal", "bash"],
+		svg: secRootShell,
+		colorable: true,
+		defaultColor: "#34C76A",
+	},
+	{
+		id: "sec-vpn",
+		name: "VPN & Túnel Seguro",
+		category: "security",
+		tags: ["vpn", "openvpn", "wireguard", "tunel", "proxy", "tor", "anonimato", "privacidade"],
+		svg: secVpn,
+		colorable: true,
+		defaultColor: "#6366F1",
+	},
+	{
+		id: "sec-router",
+		name: "Roteador / Access Point",
+		category: "security",
+		tags: ["roteador", "router", "ap", "access point", "redes", "gateway", "lan", "bssid"],
+		svg: secRouter,
+		colorable: true,
+		defaultColor: "#4C8BF5",
+	},
+	{
+		id: "sec-rf",
+		name: "Rádio / SDR / Monitor",
+		category: "security",
+		tags: ["rf", "sdr", "antena", "radio", "frequencia", "monitor mode", "bluetooth", "flipper"],
+		svg: secRf,
+		colorable: true,
+		defaultColor: "#9B67F7",
+	},
+	{
+		id: "sec-forensics",
+		name: "Forense Digital",
+		category: "security",
+		tags: ["forense", "forensics", "dfir", "evidencias", "investigacao", "biometria", "logs"],
+		svg: secForensics,
+		colorable: true,
+		defaultColor: "#2DD4BF",
+	},
+	{
+		id: "sec-ctf",
+		name: "CTF & Laboratórios",
+		category: "security",
+		tags: ["ctf", "htb", "hackthebox", "tryhackme", "flag", "desafios", "writeups", "labs"],
+		svg: secCtf,
+		colorable: true,
+		defaultColor: "#34C76A",
+	},
+	{
+		id: "sec-osint",
+		name: "OSINT & Reconhecimento",
+		category: "security",
+		tags: ["osint", "recon", "inteligencia", "investigacao", "fontes abertas", "shodan"],
+		svg: secOsint,
+		colorable: true,
+		defaultColor: "#38BDF8",
+	},
+	{
+		id: "sec-wordlist",
+		name: "Wordlists & Dicionários",
+		category: "security",
+		tags: ["wordlist", "wordlists", "rockyou", "dicionario", "brute force", "seclists", "senhas"],
+		svg: secWordlist,
+		colorable: true,
+		defaultColor: "#94A3B8",
+	},
+
+	// Programação & Infraestrutura
+	{
+		id: "dev-terminal",
+		name: "Terminal & CLI",
+		category: "dev",
+		tags: ["terminal", "cli", "bash", "zsh", "powershell", "comandos", "shell"],
+		svg: devTerminal,
+		colorable: true,
+		defaultColor: "#34C76A",
+	},
+	{
+		id: "dev-linux",
+		name: "Linux & Sistemas",
+		category: "dev",
+		tags: ["linux", "ubuntu", "debian", "arch", "kali", "kernel", "sistema operacional", "sysadmin"],
+		svg: devLinux,
+		colorable: true,
+		defaultColor: "#F7C844",
+	},
+	{
+		id: "dev-git",
+		name: "Git & Repositórios",
+		category: "dev",
+		tags: ["git", "github", "gitlab", "branch", "versionamento", "repos", "commits"],
+		svg: devGit,
+		colorable: true,
+		defaultColor: "#FB8A3C",
+	},
+	{
+		id: "dev-python",
+		name: "Python",
+		category: "dev",
+		tags: ["python", "py", "scripts", "automacao", "scapy", "dados", "ia"],
+		svg: devPython,
+		colorable: true,
+		defaultColor: "#4C8BF5",
+	},
+	{
+		id: "dev-java",
+		name: "Java & JVM",
+		category: "dev",
+		tags: ["java", "jvm", "spring", "kotlin", "android", "maven", "gradle"],
+		svg: devJava,
+		colorable: true,
+		defaultColor: "#FB8A3C",
+	},
+	{
+		id: "dev-api",
+		name: "APIs & Integrações",
+		category: "dev",
+		tags: ["api", "rest", "graphql", "webhook", "endpoints", "http", "backend"],
+		svg: devApi,
+		colorable: true,
+		defaultColor: "#9B67F7",
+	},
+	{
+		id: "dev-containers",
+		name: "Containers & Docker",
+		category: "dev",
+		tags: ["docker", "container", "containers", "kubernetes", "compose", "devops"],
+		svg: devContainers,
+		colorable: true,
+		defaultColor: "#38BDF8",
+	},
+	{
+		id: "dev-server",
+		name: "Servidores & Homelab",
+		category: "dev",
+		tags: ["servidor", "servidores", "server", "homelab", "infra", "redes", "vps"],
+		svg: devServer,
+		colorable: true,
+		defaultColor: "#64748B",
+	},
+	{
+		id: "dev-vm",
+		name: "Máquinas Virtuais",
+		category: "dev",
+		tags: ["vm", "vms", "virtualbox", "vmware", "kvm", "proxmox", "laboratorio", "virtualizacao"],
+		svg: devVm,
+		colorable: true,
+		defaultColor: "#6366F1",
+	},
+	{
+		id: "dev-cloud",
+		name: "Cloud & DevOps",
+		category: "dev",
+		tags: ["cloud", "aws", "azure", "gcp", "devops", "nuvem", "infraestrutura"],
+		svg: devCloud,
+		colorable: true,
+		defaultColor: "#38BDF8",
+	},
+	{
+		id: "dev-scripts",
+		name: "Scripts & Automação",
+		category: "dev",
+		tags: ["scripts", "automacao", "bash", "powershell", "ferramentas", "tools", "macros"],
+		svg: devScripts,
+		colorable: true,
+		defaultColor: "#EAB308",
+	},
+	{
+		id: "dev-hardware",
+		name: "Hardware & IoT",
+		category: "dev",
+		tags: ["hardware", "iot", "esp32", "arduino", "raspberry", "eletronica", "chip", "embarcados"],
+		svg: devHardware,
+		colorable: true,
+		defaultColor: "#2DD4BF",
 	},
 
 	// Genéricos

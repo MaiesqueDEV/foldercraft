@@ -528,6 +528,8 @@ export class FolderCraftSettingTab extends PluginSettingTab {
 			"all",
 			"folders",
 			"colors",
+			"security",
+			"dev",
 			"categories",
 			"generic",
 			"files",

@@ -81,9 +81,21 @@ describe("Biblioteca de Ícones SVG", () => {
 		}
 	});
 
+	it("contém 18 ícones de Segurança & Redes e 12 ícones de Dev & Infra", () => {
+		const security = library.getIconsByCategory("security");
+		const dev = library.getIconsByCategory("dev");
+
+		expect(security.length).toBe(18);
+		expect(dev.length).toBe(12);
+		expect(library.searchIcons("aircrack").some((i) => i.id === "sec-wifi-audit")).toBe(true);
+		expect(library.searchIcons("wireshark").some((i) => i.id === "sec-packets")).toBe(true);
+		expect(library.searchIcons("nmap").some((i) => i.id === "sec-nmap")).toBe(true);
+		expect(library.searchIcons("java").some((i) => i.id === "dev-java")).toBe(true);
+	});
+
 	it("valida que todos os ícones embutidos são SVGs limpos e seguros", () => {
 		const all = library.getAllIcons();
-		expect(all.length).toBeGreaterThanOrEqual(55);
+		expect(all.length).toBeGreaterThanOrEqual(88);
 
 		for (const icon of all) {
 			expect(icon.svg).toContain('viewBox="0 0 24 24"');

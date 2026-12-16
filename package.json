@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-foldercraft",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"description": "Personalize suas pastas e transforme a aparência do explorador de arquivos do Obsidian com ícones SVG inspirados no Windows 11.",
 	"main": "main.js",
 	"scripts": {

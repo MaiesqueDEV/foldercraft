@@ -14,6 +14,13 @@ describe("Motor de Regras Automáticas", () => {
 		expect(engine.matchFolder("Pessoal/Fotos", DEFAULT_AUTO_RULES)?.iconId).toBe("cat-photos");
 		expect(engine.matchFolder("Projetos", DEFAULT_AUTO_RULES)?.iconId).toBe("cat-projects");
 		expect(engine.matchFolder("Backup", DEFAULT_AUTO_RULES)?.iconId).toBe("cat-backup");
+		expect(engine.matchFolder("Estudos/Aircrack-ng", DEFAULT_AUTO_RULES)?.iconId).toBe(
+			"sec-wifi-audit"
+		);
+		expect(engine.matchFolder("Segurança", DEFAULT_AUTO_RULES)?.iconId).toBe("sec-crypto");
+		expect(engine.matchFolder("Pentest", DEFAULT_AUTO_RULES)?.iconId).toBe("sec-pentest");
+		expect(engine.matchFolder("Wireshark", DEFAULT_AUTO_RULES)?.iconId).toBe("sec-nmap");
+		expect(engine.matchFolder("Kali", DEFAULT_AUTO_RULES)?.iconId).toBe("dev-linux");
 	});
 
 	it("respeita a prioridade decrescente quando múltiplas regras casam", () => {
