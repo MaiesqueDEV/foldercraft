@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Arquivos de ambiente e sistema
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Artefatos locais do Obsidian (não versionar configurações pessoais)
+data.json
+
+# Cobertura de testes e temporários
+coverage/
+.vitest/
+*.tsbuildinfo
+
+# Observação: main.js e styles.css podem ser ignorados ou gerados via release.
+# Se preferir gerar apenas em releases do GitHub, descomente as linhas abaixo:
+# main.js
+# styles.css
